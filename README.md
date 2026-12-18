@@ -1,4 +1,4 @@
-# PEC3: Visionando el futuro con las gafas de Manovich 
+# PEC3_Manovich_Reloaded
 
 ### Recurso de aprendizaje de Cultura Digital 
 
